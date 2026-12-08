@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Groq Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="chat-container">
+    <header>
+      <h1>Groq Chatbot</h1>
+      <button id="reset-btn">New Chat</button>
+    </header>
+    <div id="messages">
+      <div class="msg bot">Assalam o Alaikum! Main aap ki kya madad kar sakta hoon?</div>
+    </div>
+    <div class="input-area">
+      <input type="text" id="user-input" placeholder="Apna message likhein..." autocomplete="off">
+      <button id="send-btn">Send</button>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
