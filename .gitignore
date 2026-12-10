@@ -20,3 +20,11 @@ htmlcov/
 .idea/
 .DS_Store
 Thumbs.db
+.venv/
+.env
+.env.local
+__pycache__/
+.vercel
+.env*
+.vercel
+.env*
